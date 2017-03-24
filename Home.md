@@ -1,4 +1,5 @@
-# CLI Command
+
+[[CLI Command]]
 
 ## To get IP address of VM in CF -Detail
 1. Set environment CF_TRACE=true
